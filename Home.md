@@ -1,3 +1,5 @@
+# Welcome to the Backtick wiki!
+
 See [the main website][1] for a gentle introduction, and [the README][2] for more info on development and contributing.
 
 For a collection cool/useful custom commands, see the [[Cool-Custom-Commands]] page.
